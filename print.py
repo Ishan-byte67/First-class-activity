@@ -1,0 +1,7 @@
+print("Hi I'm Ishan and this is my usual day.")
+print("It normally start off with me brushing my teeth and having cereal for breakfast.")
+print("Then I get dropped to school and learn.")
+print("After school, I play games for 1 and a half hours.")
+print("Then I do my homework and take a bath.")
+print("Finally I have dinner and sleep.")
+print("Thats the end of a usual day. ")
